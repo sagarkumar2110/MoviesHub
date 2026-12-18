@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="nav">
+        <a class="logo" href="index.html">
+            <span class="logo-icon">🎬</span>
+            <span>Movie<b>Hub</b></span>
+        </a>
+    </header>
+
+    <section class="hero">
+        <h1>movie hub</h1>
+        <p class="hero-sub">Type any movie title and see its poster, rating, cast and plot in one click.</p>
+
+        <div>
+            <form id="MovieForm" action="">
+                <input id="MovieInput" type="text" autocomplete="off" spellcheck="false" placeholder="Search Movie title  (e.g. Inception,The Matrix)...">
+                <select id="TypeFilter" aria-label="Filter by type">
+                    <option value="">All</option>
+                    <option value="movie">Movies</option>
+                    <option value="series">Series</option>
+                    <option value="episode">Episodes</option>
+                </select>
+                <button>Search</button>
+            </form>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title" id="ResultsTitle">Search results</h2>
+
+        <!-- As soon as you search, JS replaces this whole block with the results -->
+        <div id="MovieHub">
+            <div class="empty">
+                <div class="big">🍿</div>
+                <h3>Search your first movie</h3>
+                <p>Type a title above and hit Search. Some ideas:</p>
+                <div class="chips">
+                    <button type="button" class="chip">Inception</button>
+                    <button type="button" class="chip">The Matrix</button>
+                    <button type="button" class="chip">Avatar</button>
+                    <button type="button" class="chip">Interstellar</button>
+                    <button type="button" class="chip">Batman</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="more-wrap">
+            <button id="LoadMore" class="load-more" type="button" hidden>Load more movies</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        Made with 🍿 by <b>Movie Hub</b>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
